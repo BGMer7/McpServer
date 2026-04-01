@@ -1,0 +1,21 @@
+roles:
+  stock-analyst:
+    allowed_tools:
+      - search_stock
+      - get_price
+      - get_kline
+
+  trade-executor:
+    allowed_tools:
+      - send_order
+      - cancel_order
+      - get_position
+
+  risk-monitor:
+    allowed_tools:
+      - get_position
+      - get_exposure
+      - get_alert
+
+  admin:
+    allowed_tools: "*"
